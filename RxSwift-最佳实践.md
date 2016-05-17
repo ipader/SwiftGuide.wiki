@@ -6,5 +6,5 @@
 ## 最佳实践
 * [RxBluetoothKit：基于 RxSwift 的蓝牙通讯库](https://github.com/Polidea/RxBluetoothKit)（[Polidea](https://github.com/Polidea/)）
 * [RxGesture：基于 RxSwift 的手势视图库](https://github.com/icanzilb/RxGesture)（[Marin Todorov](https://github.com/icanzilb)）
-* [RxAlamofire](https://github.com/RxSwiftCommunity/RxAlamofire)：基于 RxSwift 的 Alamofire 封装库。
-* [SwiftNet](https://github.com/FengDeng/SwiftNet)：基于 RxSwift 和 Alamofire 的网络请求简易封装库。
+* [RxAlamofire：基于 RxSwift 的 Alamofire 封装库](https://github.com/RxSwiftCommunity/RxAlamofire)
+* [SwiftNet：基于 RxSwift 和 Alamofire 的网络请求简易封装库](https://github.com/FengDeng/SwiftNet)
