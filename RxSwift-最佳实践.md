@@ -8,4 +8,4 @@
 * [RxGesture：基于 RxSwift 的手势视图库](https://github.com/icanzilb/RxGesture)（[Marin Todorov](https://github.com/icanzilb)）
 * [RxAlamofire：基于 RxSwift 的 Alamofire 封装库](https://github.com/RxSwiftCommunity/RxAlamofire)
 * [SwiftNet：基于 RxSwift 和 Alamofire 的网络请求简易封装库](https://github.com/FengDeng/SwiftNet)
-* [RxPermission](https://github.com/sunshinejr/RxPermission)：通过绑定 RxSwift 实现的 [Permission](https://github.com/delba/Permission)
+* [RxPermission](https://github.com/sunshinejr/RxPermission)：RxSwift 绑定 [Permission](https://github.com/delba/Permission) 实现
