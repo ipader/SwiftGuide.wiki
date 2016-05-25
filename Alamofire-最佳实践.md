@@ -4,6 +4,7 @@
 
 ### 最佳实践
 * [Alamofire-SwiftyJSON](https://github.com/SwiftyJSON/Alamofire-SwiftyJSON)：简单地整合 Alamofire 和 SwiftyJSON 后，远程 JSON 使用方便了。
+* [AlamofireObjectMapper](https://github.com/tristanhimmelman/AlamofireObjectMapper)：整合了 Alamofire 和 [ObjectMapper](https://github.com/Hearst-DD/ObjectMapper/)
 * [RxAlamofire](https://github.com/RxSwiftCommunity/RxAlamofire)：基于 RxSwift 的 Alamofire 封装库。
 * [SwiftNet](https://github.com/FengDeng/SwiftNet)：基于 RxSwift 和 Alamofire 的网络请求简易封装库。
 * [Moya](https://github.com/Moya/Moya)：如果你需要[如此功能](https://github.com/artsy/eidolon/issues/9)的Swift网络API，可以考虑使用它。它基于 Alamofire, swfitz 等优秀开源类实现。
