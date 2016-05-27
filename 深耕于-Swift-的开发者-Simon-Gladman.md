@@ -1,6 +1,6 @@
 ## Simon Gladman
 
-简介：深耕于 Swift 的开发者
+简介：深耕于 Swift 的开发者 [CV](https://uk.linkedin.com/in/simon-gladman-420a001)
 
 代表作品：
 
