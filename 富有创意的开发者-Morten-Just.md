@@ -1,5 +1,5 @@
 ## Morten Just
-简介：富有创意的开发者
+简介：富有创意的开发者 [CV](http://www.linkedin.com/in/mortenjust)
 
 代表作品：
 * 一键截屏、录屏的 Mac 客户端工具 [androidtool](https://github.com/mortenjust/androidtool-mac)
