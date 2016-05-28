@@ -1,6 +1,6 @@
 ## Mattt Thompson
 
-简介：全身心拥抱开源的高产开发者
+简介：全身心拥抱开源的高产开发者 [专访](https://blog.heroku.com/archives/2013/11/12/Mattt-Thompson)
 
 代表作品：
 * 创办了 [NSHipster.com](http://nshipster.com/)
