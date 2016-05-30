@@ -2,7 +2,7 @@
 
 代表作品：
 
-* 让你快速了解 Swift 官言动态的 [Swift Weekly Brief](http://swiftweekly.github.io/)
+* 让你快速了解 Swift 官方动态的 [Swift Weekly Brief](http://swiftweekly.github.io/)
 * 著名的消息 UI 框架库 [JSQMessagesViewController](https://github.com/jessesquires/JSQMessagesViewController) 及其 Swift 版 [MessageKit](https://github.com/MessageKit/MessageKit)
 
 社交：[Github](https://github.com/jessesquires) | [Twitter](https://twitter.com/jesse_squires) | [Website](http://www.jessesquires.com/)
