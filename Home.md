@@ -6,4 +6,5 @@
   * [富有创意的开发者 Morten Just](https://github.com/ipader/SwiftGuide/wiki/%E5%AF%8C%E6%9C%89%E5%88%9B%E6%84%8F%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85-Morten-Just)
   * [挑战自我、精益求精的开发者 Daniel Dahan](https://github.com/ipader/SwiftGuide/wiki/%E6%8C%91%E6%88%98%E8%87%AA%E6%88%91%E3%80%81%E7%B2%BE%E7%9B%8A%E6%B1%82%E7%B2%BE%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85-Daniel-Dahan)
   * [深耕于 Swift 的开发者 Simon Gladman](https://github.com/ipader/SwiftGuide/wiki/%E6%B7%B1%E8%80%95%E4%BA%8E-Swift-%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85-Simon-Gladman)
+  * [最接近 Swift 的 Instagram 开发者 Jesse Squires](https://github.com/ipader/SwiftGuide/wiki/%E6%9C%80%E6%8E%A5%E8%BF%91-Swift-%E7%9A%84-Instagram-%E5%BC%80%E5%8F%91%E8%80%85-Jesse-Squires)
 
