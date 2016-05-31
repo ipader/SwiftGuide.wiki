@@ -5,4 +5,4 @@
 * 清新淡雅持续改进天气预报项目 [SwiftWeather](https://github.com/JakeLin/SwiftWeather)
 * 基于 Xcode 插件技术快速原型开发工具 [IBAnimatable](https://github.com/JakeLin/IBAnimatable)
 
-社交：[Github](http://weibo.com/yongjianlin) | [dribbble](dribbble.com/Jake_Lin) | [Twitter](https://twitter.com/Jake_Lin) | [Weibo](http://weibo.com/yongjianlin)
+社交：[Github](http://weibo.com/yongjianlin) | [dribbble](http://dribbble.com/Jake_Lin) | [Twitter](https://twitter.com/Jake_Lin) | [Weibo](http://weibo.com/yongjianlin)
