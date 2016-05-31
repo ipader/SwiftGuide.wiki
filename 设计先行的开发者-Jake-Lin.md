@@ -1,4 +1,4 @@
-简介：把设计看作灵魂的开发者 [CV](https://www.linkedin.com/in/jakelin)
+简介：设计先行的开发者 [CV](https://www.linkedin.com/in/jakelin)
 
 代表作品:
 
