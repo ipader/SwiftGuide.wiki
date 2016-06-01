@@ -1,6 +1,6 @@
 ## Lex Tang
 
-简介：小即美应用的开发者 [CV](https://cn.linkedin.com/in/lexrus)
+简介：小即是美的开发者 [CV](https://cn.linkedin.com/in/lexrus)
 
 代表作品：
 * 文字飘入飘出动画效果库 [LTMorphingLabel](https://github.com/lexrus/LTMorphingLabel)
