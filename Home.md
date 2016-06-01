@@ -8,4 +8,4 @@
   * [深耕于 Swift 的开发者 Simon Gladman](https://github.com/ipader/SwiftGuide/wiki/%E6%B7%B1%E8%80%95%E4%BA%8E-Swift-%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85-Simon-Gladman)
   * [最接近 Swift 的 Instagram 开发者 Jesse Squires](https://github.com/ipader/SwiftGuide/wiki/%E6%9C%80%E6%8E%A5%E8%BF%91-Swift-%E7%9A%84-Instagram-%E5%BC%80%E5%8F%91%E8%80%85-Jesse-Squires)
   * [设计先行的开发者 Jake Lin](https://github.com/ipader/SwiftGuide/wiki/%E8%AE%BE%E8%AE%A1%E5%85%88%E8%A1%8C%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85-Jake-Lin)
-  * [小即美应用的开发者 Lex Tang](https://github.com/ipader/SwiftGuide/wiki/%E5%B0%8F%E5%8D%B3%E6%98%AF%E7%BE%8E%E7%9A%84%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E8%80%85-Lex-Tang)
+  * [小即是美的开发者 Lex Tang](https://github.com/ipader/SwiftGuide/wiki/%E5%B0%8F%E5%8D%B3%E6%98%AF%E7%BE%8E%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85-Lex-Tang)
