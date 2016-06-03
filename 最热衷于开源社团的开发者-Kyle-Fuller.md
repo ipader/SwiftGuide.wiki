@@ -1,6 +1,6 @@
 ## Kyle Fuller
 
-简介：热衷于开源社团的开发者 [CV](https://www.linkedin.com/in/fullerkyle)
+简介：最热衷于开源社团的开发者 [CV](https://www.linkedin.com/in/fullerkyle)
 
 代表作品：
 * 参与开发 [CocoaPods](https://github.com/CocoaPods/CocoaPods), [AFNetworking](https://github.com/AFNetworking/AFNetworking), [Alamofire](https://github.com/Alamofire/Alamofire) 等优秀项目
