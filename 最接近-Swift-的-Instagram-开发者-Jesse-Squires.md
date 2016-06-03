@@ -7,6 +7,4 @@
 * 让你快速获取 Swift 官方动态的 [Swift Weekly Brief](http://swiftweekly.github.io/)
 * 著名的消息 UI 框架库 [JSQMessagesViewController](https://github.com/jessesquires/JSQMessagesViewController) 及其 Swift 版 [MessageKit](https://github.com/MessageKit/MessageKit)
 
-开源贡献：[](https://cocoapods.org/owners/1808)
-
 社交：[Github](https://github.com/jessesquires) | [Twitter](https://twitter.com/jesse_squires) | [cocoapods](https://cocoapods.org/owners/1808) | [Website](http://www.jessesquires.com/)
