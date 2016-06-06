@@ -1,6 +1,7 @@
 ### 教程
 * [Alamofire - 1. 基础教程](http://www.jianshu.com/p/f1208b5e42d9)，[2. 进阶教程](http://www.jianshu.com/p/30599f64a09c)：该系列教程通过示例项目分步骤详细介绍了 Alamofire 网络库的使用技巧。Alamofire 是 Mattt Thompson 为其著名的 AFNetworking 采用 Swift 重写的网络库。原文：[Alamofire Tutorial: Getting Started](https://www.raywenderlich.com/121540/alamofire-tutorial-getting-started)，来源：Ray Wenderlich，作者：Essan Parto，译者：[@星夜暮晨](http://weibo.com/u/3227937731)
 * [如何在 Swift 中使用 Alamofire 进行网络编程](http://swift.gg/2015/12/22/alamofire-beginner-guide/)：“在这个又臭又长、近乎 3500 多词的教程中，我们将探讨一系列广泛的网络基本话题，并建立一个假日待办应用”。原文：[The Absolute Guide to Networking in Swift with Alamofire](http://www.appcoda.com/alamofire-beginner-guide/)，来源：AppCoda，作者：Ｇregg Ｍojica，译文来源：[SwiftGG翻译组](http://weibo.com/swiftguide)
+* [iOS 源代码分析 --- Alamofire](https://github.com/Draveness/iOS-Source-Code-Analyze/blob/master/Alamofire/iOS%20%E6%BA%90%E4%BB%A3%E7%A0%81%E5%88%86%E6%9E%90%20----%20Alamofire.md) By [Draveness](https://github.com/Draveness)
 
 ### 最佳实践
 * [Alamofire-SwiftyJSON](https://github.com/SwiftyJSON/Alamofire-SwiftyJSON)：简单地整合 Alamofire 和 SwiftyJSON 后，远程 JSON 使用方便了。
