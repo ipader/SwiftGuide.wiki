@@ -1,6 +1,6 @@
 ## Roy Marmelstein
 
-简介：好接地气的开发者 [CV](http://fr.linkedin.com/pub/roy-marmelstein/27/365/2ba/)
+简介：好（hào）接地气的开发者 [CV](http://fr.linkedin.com/pub/roy-marmelstein/27/365/2ba/)
 
 代表作品：
 
