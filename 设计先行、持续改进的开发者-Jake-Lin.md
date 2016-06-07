@@ -1,6 +1,6 @@
 ## Jake Lin
 
-简介：设计先行的开发者 [CV](https://www.linkedin.com/in/jakelin)
+简介：设计先行、持续改进的开发者 [CV](https://www.linkedin.com/in/jakelin)
 
 代表作品:
 
