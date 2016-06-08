@@ -9,4 +9,4 @@
 * 最早发布了 Swift 版 Hamburger 按钮转场动画开发教程（[How to build a nice Hamburger Button transition in Swift](http://robb.is/working-on/a-hamburger-button-transition/)）及示例项目（[hamburger-button](https://github.com/robb/hamburger-button)）
 * 开发了上架应用 [SoundCloud](http://itunes.apple.com/en/app/soundcloud/id336353151), [Artsy](http://robb.is/working-on/artsy-iphone-app/) 等
 
-社交：[Github](https://github.com/robb) | [Twitter](https://twitter.com/dlx) | [dribbble](https://dribbble.com/robb) | Website](http://robb.is)
+社交：[Github](https://github.com/robb) | [Twitter](https://twitter.com/dlx) | [dribbble](https://dribbble.com/robb) | [Website](http://robb.is)
