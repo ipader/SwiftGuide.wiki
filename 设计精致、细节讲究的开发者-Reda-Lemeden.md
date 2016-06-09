@@ -1,6 +1,6 @@
 ## Reda Lemeden
 
-简介：设计精致、注重细节的开发者 [CV](https://redalemeden.com/) 
+简介：设计精致、细节讲究的开发者 [CV](https://redalemeden.com/) 
 
 代表作品：
 
