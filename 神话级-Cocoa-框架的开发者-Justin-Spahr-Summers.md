@@ -1,4 +1,5 @@
 ## Justin Spahr-Summers
+![](https://avatars3.githubusercontent.com/u/432536?v=3&s=230)
 
 简介：神话级 Cocoa 框架的开发者 [CV](http://stackoverflow.com/cv/jspahrsummers)
 
