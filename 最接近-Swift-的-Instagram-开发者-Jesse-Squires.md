@@ -1,4 +1,5 @@
 ## Jesse Squires
+![](https://avatars2.githubusercontent.com/u/2301114?v=3&s=230)
 
 简介：最接近 Swift 的 Instagram 开发者，Instagram 主要开发者之一 [CV](https://www.linkedin.com/in/jessesquires)
 
