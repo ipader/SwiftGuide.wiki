@@ -1,4 +1,5 @@
 ## Oktawian Chojnacki
+![](https://avatars3.githubusercontent.com/u/3382607?v=3&s=230)
 
 简介：最热衷于 OOD 演练的开发者 [CV](https://www.linkedin.com/in/oktawianchojnacki)
 
