@@ -1,4 +1,5 @@
 ## Kyle Fuller
+![](https://avatars0.githubusercontent.com/u/44164?v=3&s=230)
 
 简介：最热衷于开源社团的开发者 [CV](https://www.linkedin.com/in/fullerkyle)
 
