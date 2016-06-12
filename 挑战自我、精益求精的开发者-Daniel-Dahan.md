@@ -1,4 +1,5 @@
 ## Daniel Dahan
+![](https://avatars3.githubusercontent.com/u/9982123?v=3&s=230)
 
 个人简介：不断挑战自我、精益求精的开发者。[CV](https://ca.linkedin.com/in/daniel-dahan-7a227460)
 
