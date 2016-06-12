@@ -1,4 +1,5 @@
 ## Lex Tang
+![](https://avatars1.githubusercontent.com/u/219689?v=3&s=230)
 
 简介：小即是美的开发者 [CV](https://cn.linkedin.com/in/lexrus)
 
