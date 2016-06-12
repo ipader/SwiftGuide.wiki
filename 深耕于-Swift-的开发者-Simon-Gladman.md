@@ -1,4 +1,5 @@
 ## Simon Gladman
+![](https://avatars2.githubusercontent.com/u/6221298?v=3&s=230)
 
 简介：深耕于 Swift 的开发者 [CV](https://uk.linkedin.com/in/simon-gladman-420a001)
 
