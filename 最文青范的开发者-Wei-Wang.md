@@ -1,4 +1,5 @@
-# Wei Wang
+## Wei Wang
+![](https://avatars2.githubusercontent.com/u/1019875?v=3&s=230)
 
 简介：最文青范的开发者 [CV](https://www.linkedin.com/in/onevcat)
 
