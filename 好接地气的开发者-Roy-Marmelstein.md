@@ -1,4 +1,5 @@
 ## Roy Marmelstein
+![](https://avatars2.githubusercontent.com/u/889949?v=3&s=230)
 
 简介：好（hào）接地气的开发者 [CV](http://fr.linkedin.com/pub/roy-marmelstein/27/365/2ba/)
 
