@@ -1,4 +1,5 @@
 ## Daniel Cohen Gindi
+![](https://avatars2.githubusercontent.com/u/366926?v=3&s=230)
 
 简介：随时产品化思考的开发者 [CV](https://il.linkedin.com/in/danielgindi)
 
