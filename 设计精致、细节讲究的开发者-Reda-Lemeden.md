@@ -1,4 +1,5 @@
 ## Reda Lemeden
+![](https://avatars1.githubusercontent.com/u/519433?v=3&s=230)
 
 简介：设计精致、细节讲究的开发者 [CV](https://redalemeden.com/) 
 
