@@ -1,4 +1,5 @@
 ## Kevin（周楷雯）
+![](https://avatars3.githubusercontent.com/u/1156192?v=3&s=230)
 
 简介：冲劲十足、乐在其中的开发者 [专访](http://www.infoq.com/cn/news/2015/10/kevinzhow-interview)
 
