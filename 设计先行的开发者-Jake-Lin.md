@@ -1,4 +1,5 @@
 ## Jake Lin
+![](https://avatars1.githubusercontent.com/u/573856?v=3&s=230)
 
 简介：设计先行、持续改进的开发者 [CV](https://www.linkedin.com/in/jakelin)
 
