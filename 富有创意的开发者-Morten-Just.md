@@ -1,4 +1,6 @@
 ## Morten Just
+![](https://avatars2.githubusercontent.com/u/1548468?v=3&s=230)
+
 简介：富有创意的开发者 [CV](http://www.linkedin.com/in/mortenjust)
 
 代表作品：
