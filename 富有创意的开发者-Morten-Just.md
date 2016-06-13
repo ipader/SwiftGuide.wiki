@@ -8,4 +8,4 @@
 * 只支持 1000 常用单词的文本编辑器 [cleartext](https://github.com/mortenjust/cleartext-mac)（灵感来源《Complicated Stuff in Simple Words》）
 * 视频拖拽到应用窗口后自动转换为 GIF 动画工具 [droptogif](https://github.com/mortenjust/droptogif)（转换动画很赞）
 
-社交：[Github](https://github.com/mortenjust) | [Twitter](https://twitter.com/mortenjust)
+社交：[Github](https://github.com/mortenjust) | [Twitter](https://twitter.com/mortenjust) | [Medium](https://medium.com/@mortenjust)
