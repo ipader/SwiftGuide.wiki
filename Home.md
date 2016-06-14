@@ -2,4 +2,4 @@
 
 * [开发者个人资料页](https://github.com/ipader/SwiftGuide/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E4%B8%AA%E4%BA%BA%E8%B5%84%E6%96%99%E9%A1%B5)
 
-* [开发团队资料页](https://github.com/ipader/SwiftGuide/wiki/%E5%BC%80%E5%8F%91%E5%9B%A2%E9%98%9F%E8%B5%84%E6%96%99%E9%A1%B5)
+* [开发者团队资料页](https://github.com/ipader/SwiftGuide/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E5%9B%A2%E9%98%9F%E8%B5%84%E6%96%99%E9%A1%B5)
