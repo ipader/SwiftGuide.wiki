@@ -1,7 +1,7 @@
 ## Yalantis
 ![](https://avatars0.githubusercontent.com/u/752338?v=3&s=200)
 
-简介：专注于移动开发、乐活开源界的团队
+简介：专注于移动开发服务、乐活开源界的团队
 
 代表作品：
 * 基于卡片的 Tinder-Like 动画效果组件及示例 [Koloda](https://github.com/Yalantis/Koloda)
