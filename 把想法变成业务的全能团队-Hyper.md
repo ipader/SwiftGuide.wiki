@@ -1,6 +1,7 @@
 ## Hyper
 
 简介：把想法变成业务的全能团队
+![](https://avatars2.githubusercontent.com/u/1340892?v=3&s=200)
 
 代表作品：
 * 使用简单、功能实用的消息及应用通知组件 [Whisper](https://github.com/hyperoslo/Whisper)
