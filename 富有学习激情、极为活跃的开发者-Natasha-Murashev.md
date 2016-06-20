@@ -1,7 +1,7 @@
 ## Natasha Murashev
 ![](https://avatars1.githubusercontent.com/u/1157147?v=3&s=460)
 
-简介：富有学习激情、活跃的开发者
+简介：富有学习激情、极为活跃的开发者
 
 代表作品：
 * Swift 最佳实践实习网站 [natashatherobot.com](http://natashatherobot.com)
