@@ -1,5 +1,5 @@
 ## Natasha Murashev
-![](https://avatars1.githubusercontent.com/u/1157147?v=3&s=460)
+![](https://avatars1.githubusercontent.com/u/1157147?v=3&s=230)
 
 简介：富有学习激情、极为活跃的开发者
 
