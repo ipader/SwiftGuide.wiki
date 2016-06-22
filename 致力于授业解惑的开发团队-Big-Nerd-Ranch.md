@@ -9,4 +9,4 @@
 * 出版了 [Swift Programming](https://www.bignerdranch.com/we-write/swift-programming/), [iOS Programming](https://www.bignerdranch.com/we-write/ios-programming/), [Objective-C Programming](https://www.bignerdranch.com/we-write/objective-c-programming/), [Android Programming](https://www.bignerdranch.com/we-write/android-programming/) 等；
 * [提供专业的沉浸式培训服务](https://www.bignerdranch.com/we-teach/)。
 
-社交：[Github](http://www.github.com/bignerdranch) | [Twitter](http://twitter.com/bignerdranch) | [dribbble](https://dribbble.com/bignerdranch) | [facebook](http://www.facebook.com/bignerdranch) | [Website](https://www.bignerdranch.com)
+社交：[Github](http://www.github.com/bignerdranch) | [Twitter](http://twitter.com/bignerdranch) | [dribbble](https://dribbble.com/bignerdranch) | [Website](https://www.bignerdranch.com) | [facebook](http://www.facebook.com/bignerdranch)
