@@ -1,10 +1,93 @@
 ## 目录
-* [交互设计及移动开发梦之队 Ramotion](#ramotion)
-* [专注于移动开发服务、乐活开源界的团队 Yalantis](#yalantis)
-* [把想法变成业务的全能团队 Hyper](#hyper)
-* [致力于打开全栈通道的中间件团队 PerfectlySoft](#perfectlysoft)
-* [练就软件技术精英的全栈团队 Thoughtbot](#thoughtbot)
-* [致力于授业解惑的开发团队 Big Nerd Ranch](#big-nerd-ranch)
+* Swift 开源团队预览
+* Swift 开源项目团队
+  * [最流行的管依赖管理项目团队 Carthage](#Carthage)
+  * [使用最广泛活跃的反应式编程项目团队 ReactiveX](#ReactiveX)
+  * [使用最广泛活跃的 Cocoa 风格反应式编程项目团队 ReactiveCocoa](#ReactiveCocoa)
+  * [专注于 Swift 高性能服务端框架项目 Perfect 项目团队 PerfectlySoft](#perfectlysoft)
+  * [开源机器学习框架开发项目团队 TensorFlow](#TensorFlow)
+  * [开发已超过 500 个本地库扩展的生产力工具库项目团队 SwifterSwift](#SwifterSwift)
+  * [最流行的 Swift 网络库开发团队 Alamofire](#Alamofire)
+  * [最专注的 GitHub 第三方应用开发团队 GitHawkApp](#GitHawkApp)
+  * [最专业的音乐开发框架项目团队 AudioKit](#AudioKit) 
+  * [专注于纯 Swift 语言 Web 服务器开发团队 vapor](#vapor)
+  * [专注于应用数据流及状态管理项目团队 ReSwift](#ReSwift)
+  * [专注于网络抽象层框架开发团队 Moya](#Moya)
+  * [交互设计及移动开发梦之队 Ramotion](#ramotion)
+  * [专注于移动开发服务、乐活开源界的团队 Yalantis](#yalantis)
+  * [把想法变成业务的全能团队 Hyper](#hyper)
+  * [提供专业移动设计和开发之余有开源建树的团队 SwiftKickMobile](SwiftKickMobile)
+  * [专注于探索函数化编程的视频系列团队 pointfreeco](#pointfreeco)
+* 已涉足 Swift 开源项目的团队和组织
+  * [apple](#apple)
+  * [IBM Swift](#IBM-Swift)
+  * [amazon](#amazon)
+  * [facebook](#facebook)
+  * [twitter](#twitter)
+  * [Instagram](#Instagram)
+  * [realm](#realm)
+  * [alibaba](#alibaba)
+  * [airbnb](#airbnb)
+  * [eBay](#eBay)
+  * [mozilla mobile](#mozilla-mobile)
+  * [wordpress mobile ](#wordpress-mobile)
+  * [socketio](#socketio)
+  * [materialmotion](#materialmotion)
+  *  [kickstarter](#kickstarter)
+  * [Thoughtbot](#thoughtbot)
+  * [xmartlabs](xmartlabs)
+  * [Big Nerd Ranch](#big-nerd-ranch)
+  * [知名开发培训博客 raywenderlich](#raywenderlich)
+  * [知名开发技术博客 NSHipster](#NSHipster)
+
+## Swift 开源团队预览
+![](https://diycode.b0.upaiyun.com/photo/2018/bfa3d95a2285f6617b0fb75a29fe5c0d.png)
+------------
+整理中……
+
+## Carthage
+![](https://avatars2.githubusercontent.com/u/9146792?s=200&v=4)
+
+简介：最流行的管依赖管理项目团队 
+
+代表作品：
+* 简单，去中心化库 Cocoa 依赖管理框架 [Carthage](https://github.com/Carthage/Carthage) ➟ [入门指南](https://www.raywenderlich.com/416-carthage-tutorial-getting-started)
+
+社交：[Github](https://github.com/Carthage)   | Twitter
+
+## ReactiveX
+
+![](https://avatars3.githubusercontent.com/u/6407041?s=200&v=4)
+
+简介：使用最广泛活跃的反应式编程项目团队
+
+代表作品：
+* 简单、高效，最活泼的 Swift 函数反应式编程框架 [ReSwift](https://github.com/ReactiveX/RxSwift)
+* Java 反应式编程扩展库 [RxJava](https://github.com/ReactiveX/RxJava) ➟ [入门指南](https://github.com/ReactiveX/RxJava/wiki/Getting-Started)
+* JavaScript 反应式编程扩展库 [RxJS](https://github.com/ReactiveX/rxjs) ➟ [开始吧](https://rxjs-dev.firebaseapp.com)
+
+社交：[GitHub](https://github.com/ReactiveX) | [Twitter](https://twitter.com/ReactiveX) | [Website](http://reactivex.io)
+
+## ReactiveCocoa
+![](https://avatars0.githubusercontent.com/u/3422977?s=200&v=4)
+
+简介：使用最广泛活跃的 Cocoa 风格反应式编程项目团队
+
+代表作品：
+* 函数反应式编程库 [ReactiveSwift](https://github.com/ReactiveCocoa/ReactiveSwift) ➟ [入门指南](http://reactivecocoa.io/reactiveswift/docs/latest/)
+* Cocoa 风格函数反应式编程库 [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa)（基于 ReactiveSwift）➟  [入门指南](https://www.raywenderlich.com/2493-reactivecocoa-tutorial-the-definitive-introduction-part-1-2)
+
+[GitHub](https://github.com/ReactiveCocoa) | [Twitter](https://twitter.com/reactivecocoa) | [Website](http://reactivecocoa.io)
+
+## PerfectlySoft
+![](https://avatars0.githubusercontent.com/u/14945043?s=200&v=4)
+
+简介：专注于 Swift 高性能服务端框架项目 Perfect 项目团队 PerfectlySoft
+
+代表作品：
+*  功能更强大，性能更好的 Web 服务器框架 [Perfect](https://github.com/PerfectlySoft/Perfect) ➟  [入门指南](https://www.perfect.org/docs/gettingStarted.html)
+
+社交：[GitHub](https://github.com/PerfectlySoft) | [Twitter](https://twitter.com/perfectlysoft) | [Website](http://perfect.org/)
 
 ## Ramotion
 ![](https://avatars0.githubusercontent.com/u/6028820?v=3&s=200)
